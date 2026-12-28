@@ -69,26 +69,7 @@ For running NETSPEED, use a supported Linux environment rather than native Windo
 
 ### Linux
 
-The recommended option is [rustup](https://rustup.rs/), the official Rust installer. Open a terminal and run:
-
-```bash
-curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
-```
-
-Follow the prompts, then load the Rust environment in your current terminal:
-
-```bash
-source "$HOME/.cargo/env"
-```
-
-Verify that Rust and Cargo are available:
-
-```bash
-rustc --version
-cargo --version
-```
-
-You can also install the distribution-packaged Rust compiler and Cargo using one of these package managers:
+You can install the distribution-packaged Rust compiler and Cargo using one of these package managers:
 
 **APT (Debian, Ubuntu, Linux Mint, and other APT-based distributions):**
 
@@ -133,26 +114,13 @@ Clone the repository:
 
 ```bash
 git clone https://github.com/mr-codeey/NETSPEED.git
-cd netspeed
+cd NETSPEED
 ```
 
 Build and launch:
 
 ```bash
 cargo run --release
-```
-
-Or build first and run the executable:
-
-```bash
-cargo build --release
-./target/release/netspeed
-```
-
-You can optionally pass a network interface name:
-
-```bash
-./target/release/netspeed wlan0
 ```
 
 Install locally with Cargo:
